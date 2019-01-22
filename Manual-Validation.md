@@ -27,4 +27,3 @@ The Following things are getting tested:
   * Create Job (POST /jobs)
   * Start Job (POST /jobs/<job_id>/results)
   * Get Job Results (GET /jobs/<job_id>/results)
-
