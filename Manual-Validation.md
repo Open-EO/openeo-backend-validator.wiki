@@ -4,9 +4,9 @@ Testing the Proof of concept functionality with the python clients against the b
 
 | Clients v / Back Ends >  | EODC | EURAC | GEE | R Back End | VITO | 
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-|  JS | Not Available  | ToDo  | Works | Works | ToDo  |
+|  JS | Not Available  | Job Management  | Works | Works | ToDo  |
 |  Python | Not Available  | Job Management  | Works  | ToDo |  Job Management |
-|  R | ToDo  | Not Available  | ToDo  | ToDo  | ToDo  |
+|  R | Not Available  | Job Management  | ToDo  | ToDo  | ToDo  |
 
 The Following things are getting tested: 
 * Get Capabilities
