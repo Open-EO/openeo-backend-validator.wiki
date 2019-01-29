@@ -1,6 +1,7 @@
 # Testing tools that can be helpful for the compliance testing
 
 * [openapi-core](https://pypi.org/project/openapi-core/) (Python)
+   * Not able to make it run (with our OpenAPI 3 specification)   
 * [pyramic_openapi3](https://github.com/niteoweb/pyramid_openapi3) (Python)
    * Only for pyramic services 
 * [openapi-spec-validator](https://github.com/p1c2u/openapi-spec-validator) (Python)
