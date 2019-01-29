@@ -2,11 +2,11 @@
 
 Testing the Proof of concept functionality with the python clients against the back ends of version 0.3.1.
 
-| Clients v / Back Ends >  | EODC | EURAC | GEE | R Back End | VITO | 
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-|  JS | Not Available  | Job Management  | Works | Works | ToDo  |
-|  Python | Not Available  | Job Management  | Works  | ToDo |  Job Management |
-|  R | Not Available  | Job Management  | ToDo  | ToDo  | ToDo  |
+| Clients v / Back Ends >  | EODC | EURAC | GEE | R Back End | VITO | Mundialis |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+|  JS | Not Available  | Job Management  | Works | Works | ToDo  | ToDo  |
+|  Python | Not Available  | Job Management  | Works  | ToDo |  Job Management | ToDo  |
+|  R | Not Available  | Job Management  | ToDo  | ToDo  | ToDo  | ToDo  |
 
 The Following things are getting tested: 
 * Get Capabilities
