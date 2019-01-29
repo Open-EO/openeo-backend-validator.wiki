@@ -5,6 +5,7 @@
 * [pyramic_openapi3](https://github.com/niteoweb/pyramid_openapi3) (Python)
    * Only for pyramic services 
 * [openapi-spec-validator](https://github.com/p1c2u/openapi-spec-validator) (Python)
+   * Only validates the specification, but not implementations of it
 * [kin-openapi](https://github.com/getkin/kin-openapi) (GO)
 * [dredd](https://github.com/apiaryio/dredd) (several languages, but experimental support for openAPI 3)
 * [kogosoftwarellc/open-api](https://github.com/kogosoftwarellc/open-api) (Javascript)
