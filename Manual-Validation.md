@@ -4,9 +4,9 @@ Testing the Proof of concept functionality with the python clients against the b
 
 | Clients v / Back Ends >  | EODC | EURAC | GEE | R Back End | VITO | Mundialis |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-|  JS | Not Available  | Job Management  | Works | Works | ToDo  | Not Available |
-|  Python | Not Available  | Job Management  | Works  | ToDo |  Works | Not Available |
-|  R | Not Available  | Job Management  | ToDo  | ToDo  | ToDo  | Not Available |
+|  JS | Not Available  | Job Management  | Works | filter_bbox issue | ToDo  | Not Available |
+|  Python | Not Available  | Job Management  | Works  | filter_bbox issue |  Works | Not Available |
+|  R | Not Available  | Job Management  | ToDo  | filter_bbox issue  | ToDo  | Not Available |
 
 The Following things are getting tested: 
 * Get Capabilities
