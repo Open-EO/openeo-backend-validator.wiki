@@ -8,5 +8,6 @@
    * Only validates the specification, but not implementations of it
 * [kin-openapi](https://github.com/getkin/kin-openapi) (GO)
 * [dredd](https://github.com/apiaryio/dredd) (several languages, but experimental support for openAPI 3)
+   * Support for OpenAPI 3 not sufficient and development seems dead on it right now
 * [kogosoftwarellc/open-api](https://github.com/kogosoftwarellc/open-api) (Javascript)
 * [falguard](https://github.com/gwaramadze/falguard) (Python)
