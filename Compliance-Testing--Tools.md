@@ -6,8 +6,8 @@
    * Only for pyramic services 
 * [openapi-spec-validator](https://github.com/p1c2u/openapi-spec-validator) (Python)
    * Only validates the specification, but not implementations of it
-* [kin-openapi](https://github.com/getkin/kin-openapi) (GO)
-   * Is at least able to load the specification :1st_place_medal: 
+* [kin-openapi](https://github.com/getkin/kin-openapi) (GO) :1st_place_medal:
+   * Is at least able to load the specification  
    * Related to [apisprout](https://github.com/danielgtaylor/apisprout), Mockup Server, which can be interesting for Client testing...
 * [dredd](https://github.com/apiaryio/dredd) (several languages, but experimental support for openAPI 3)
    * Support for OpenAPI 3 not sufficient and development seems dead on it right now
