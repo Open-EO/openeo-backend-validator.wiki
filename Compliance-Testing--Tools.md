@@ -12,4 +12,5 @@
 * [dredd](https://github.com/apiaryio/dredd) (several languages, but experimental support for openAPI 3)
    * Support for OpenAPI 3 not sufficient and development seems dead on it right now
 * [kogosoftwarellc/open-api](https://github.com/kogosoftwarellc/open-api) (Javascript)
+   * Couldn't get it running yet, but it is actively maintained so maybe something to have an eye on.
 * [falguard](https://github.com/gwaramadze/falguard) (Python)
